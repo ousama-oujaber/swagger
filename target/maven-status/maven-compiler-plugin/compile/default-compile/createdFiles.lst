@@ -1,0 +1,9 @@
+com/example/crudapi/config/DataLoader.class
+com/example/crudapi/config/OpenAPIConfig.class
+com/example/crudapi/entity/Product.class
+com/example/crudapi/dto/ProductDTO.class
+com/example/crudapi/repository/ProductRepository.class
+com/example/crudapi/service/ProductServiceImpl.class
+com/example/crudapi/CrudApiApplication.class
+com/example/crudapi/service/ProductService.class
+com/example/crudapi/controller/ProductController.class

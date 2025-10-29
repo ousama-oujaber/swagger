@@ -1,0 +1,9 @@
+/home/protocol/Downloads/code/spring-boot-crud-api/src/main/java/com/example/crudapi/config/DataLoader.java
+/home/protocol/Downloads/code/spring-boot-crud-api/src/main/java/com/example/crudapi/service/ProductService.java
+/home/protocol/Downloads/code/spring-boot-crud-api/src/main/java/com/example/crudapi/controller/ProductController.java
+/home/protocol/Downloads/code/spring-boot-crud-api/src/main/java/com/example/crudapi/dto/ProductDTO.java
+/home/protocol/Downloads/code/spring-boot-crud-api/src/main/java/com/example/crudapi/repository/ProductRepository.java
+/home/protocol/Downloads/code/spring-boot-crud-api/src/main/java/com/example/crudapi/service/ProductServiceImpl.java
+/home/protocol/Downloads/code/spring-boot-crud-api/src/main/java/com/example/crudapi/entity/Product.java
+/home/protocol/Downloads/code/spring-boot-crud-api/src/main/java/com/example/crudapi/config/OpenAPIConfig.java
+/home/protocol/Downloads/code/spring-boot-crud-api/src/main/java/com/example/crudapi/CrudApiApplication.java
